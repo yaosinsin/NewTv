@@ -2689,6 +2689,16 @@
    "name": "不完美源",
    "url": "http://www.sinsintv.com/CN/bwm.php",
    "type": 0
+  },
+  {
+   "name": "CCSH直播",
+   "url": "http://www.sinsintv.com/CN/ccsh_live.txt",
+   "type": 0
+  },
+  {
+   "name": "DJ音乐厅",
+   "url": "http://www.sinsintv.com/dj99_live.txt",
+   "type": 0
   }
  ],
  "parses": [

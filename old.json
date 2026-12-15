@@ -2671,6 +2671,12 @@
  ],
  "lives": [
   {
+   "name": "good20261215",
+   "url": "http://www.sinsintv.com/CN/good20261215.txt",
+   "type": 0,
+   "first": true
+  },
+  {
    "name": "咪咕1",
    "type": 0,
    "url": "http://47.120.41.246:8025/vip/jar/zb.php"

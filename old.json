@@ -2699,6 +2699,11 @@
    "name": "DJ音乐厅",
    "url": "http://www.sinsintv.com/dj99_live.txt",
    "type": 0
+  },
+  {
+   "name": "WTV",
+   "url": "http://www.sinsintv.com/CN/wtv_live.txt",
+   "type": 0
   }
  ],
  "parses": [

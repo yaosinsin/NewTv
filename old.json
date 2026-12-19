@@ -2697,6 +2697,1023 @@
    "quickSearch": 1,
    "filterable": 0,
    "_src": "dcjk-import-20261219"
+  },
+  {
+   "key": "AList",
+   "name": "👁️Alist┃DIY👁️",
+   "type": 3,
+   "api": "csp_AListGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "AiDj",
+   "name": "❤️AI剧┃弹幕",
+   "type": 3,
+   "api": "csp_AiDjGuard",
+   "quickSearch": 0,
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/fty_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "AiNewDuoDuo",
+   "name": "💓多多┃4K💓",
+   "type": 3,
+   "api": "csp_AiNewDuoDuoGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "AiNewHuBan",
+   "name": "💓虎斑┃4K💓",
+   "type": 3,
+   "api": "csp_AiNewHuBanGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "玩偶_3",
+   "name": "💓‍玩偶┃4K💓‍",
+   "type": 3,
+   "api": "csp_AiNewWoggGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "原盘",
+   "name": "💓‍原盘┃4K💓‍",
+   "type": 3,
+   "api": "csp_AiNewZhiNan4KGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "AiQwMkv",
+   "name": "💓‍七味┃4K💓‍",
+   "type": 3,
+   "api": "csp_AiQwMkvGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "alllive",
+   "name": "🎮一直播┃直播",
+   "type": 3,
+   "api": "csp_AllliveGuard",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "timeout": 15,
+   "playerType": "2",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "ext": "uqGL1fpJNAUN8ORQgIPD+b6l+CzC2t8=",
+   "jar": "http://www.sinsintv.com/CN/s15_09.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "AnimeAiGongHeGuo",
+   "name": "🤡共和┃动漫🤡",
+   "type": 3,
+   "api": "csp_AnimeAiGongHeGuoGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/kstore_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "AnimeCiYuanCheng",
+   "name": "🤡次元┃动漫🤡",
+   "type": 3,
+   "api": "csp_AnimeCiYuanChengGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "AnimeXiFan",
+   "name": "🤡稀饭┃动漫🤡",
+   "type": 3,
+   "api": "csp_AnimeXiFanGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "瓜子",
+   "name": "👀瓜子┃不卡",
+   "type": 3,
+   "api": "csp_AppgzGuard",
+   "timeout": 15,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "jar": "http://www.sinsintv.com/CN/fty_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "biliys",
+   "name": "🅱哔哩┃影视🅱",
+   "type": 3,
+   "api": "csp_BiliYsGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "BookAiYueTing",
+   "name": "🎃‍悦庭┃听书🎃",
+   "type": 3,
+   "api": "csp_BookAiYueTingGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "timeout": 120,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "BookHeMa",
+   "name": "🎃‍小马┃听书🎃",
+   "type": 3,
+   "api": "csp_BookHeMaGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "BpanSo",
+   "name": "🐞盘他┃嘟嘟",
+   "type": 3,
+   "api": "csp_BpanSoGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": {
+    "Cloud-drive": "tvfan/Cloud-drive.txt"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_09.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "比特",
+   "name": "🍄比特┃不卡",
+   "type": 3,
+   "api": "csp_BttwooGuard",
+   "timeout": 10,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "jar": "http://www.sinsintv.com/CN/s15_09.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "ChildrenAiBaoBao",
+   "name": "👼宝宝┃儿歌👼",
+   "type": 3,
+   "api": "csp_ChildrenAiBaoBaoGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 2
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "ChildrenAiBeiWa",
+   "name": "👼贝贝┃儿歌👼",
+   "type": 3,
+   "api": "csp_ChildrenAiBeiWaGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 2
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "ChildrenAiTuTu",
+   "name": "👼兔兔┃儿歌👼",
+   "type": 3,
+   "api": "csp_ChildrenAiTuTuGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 2
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "DiyVod",
+   "name": "👁Vod┃DIY👁️",
+   "type": 3,
+   "api": "csp_DiyVodGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "style": {
+    "type": "list"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "多多_2",
+   "name": "🏀多多┃回放",
+   "type": 3,
+   "api": "csp_DoubaoGuard",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "style": {
+    "type": "list"
+   },
+   "jar": "http://www.sinsintv.com/CN/fty_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "DuanJuAiHaoKan",
+   "name": "🍉短剧┃好看🍉",
+   "type": 3,
+   "类型": "短剧",
+   "api": "csp_DuanJuAiHaoKanGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "DuanJuAiQiMiao",
+   "name": "🍉短剧┃小猫🍉",
+   "type": 3,
+   "类型": "短剧",
+   "api": "csp_DuanJuAiQiMiaoGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "DuanJuAiWeiGuan",
+   "name": "🍉短剧┃小薇🍉",
+   "type": 3,
+   "类型": "短剧",
+   "api": "csp_DuanJuAiWeiGuanGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "DuanJuAiXingYa",
+   "name": "🍉短剧┃星星🍉",
+   "type": 3,
+   "类型": "短剧",
+   "api": "csp_DuanJuAiXingYaGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "Emby001",
+   "name": "💓Emby001┃4K💓",
+   "type": 3,
+   "api": "csp_EmbyDiyGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": {
+    "embynumber": 0
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "Emby",
+   "name": "💓Emby┃4K💓",
+   "type": 3,
+   "api": "csp_EmbyGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "FakeAi115Share",
+   "name": "💓115┃分享💓‍",
+   "type": 3,
+   "api": "csp_FakeAi115ShareGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "timeout": 50,
+   "style": {
+    "type": "list"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "Aid",
+   "name": "🚑急救┃教学",
+   "type": 3,
+   "api": "csp_FirstAidGuard",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 3.8
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_09.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "韩剧",
+   "name": "🐱韩迷┃外剧",
+   "type": 3,
+   "api": "csp_HanquanGuard",
+   "timeout": 10,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "jar": "http://www.sinsintv.com/CN/fty_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "花生",
+   "name": "🥜花生┃不卡",
+   "type": 3,
+   "api": "csp_HuashuGuard",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "jar": "http://www.sinsintv.com/CN/fty_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "文采",
+   "name": "💮文采┃秒播",
+   "type": 3,
+   "api": "csp_JpysGuard",
+   "timeout": 10,
+   "playerType": 1,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "jar": "http://www.sinsintv.com/CN/s15_09.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "剧迷",
+   "name": "🍊橘猫┃多线",
+   "type": 3,
+   "api": "csp_JumiTvGuard",
+   "timeout": 10,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "jar": "http://www.sinsintv.com/CN/fty_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "九五",
+   "name": "⚽九五┃看球",
+   "type": 3,
+   "api": "csp_K9580Guard",
+   "timeout": 10,
+   "searchable": 0,
+   "changeable": 0,
+   "style": {
+    "type": "list"
+   },
+   "jar": "http://www.sinsintv.com/CN/fty_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "抠搜",
+   "name": "🌶️抠抠┃搜搜",
+   "type": 3,
+   "api": "csp_KkSsGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": {
+    "Cloud-drive": "tvfan/Cloud-drive.txt"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_09.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "立播",
+   "name": "🌟立播┃不卡",
+   "type": 3,
+   "api": "csp_LibvioGuard",
+   "timeout": 10,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "ext": {
+    "Cloud-drive": "tvfan/Cloud-drive.txt",
+    "siteUrl": "https://www.libvio.pw/"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_09.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "LiveAiDouYu",
+   "name": "🐳斗鱼┃直播🐳",
+   "type": 3,
+   "api": "csp_LiveAiDouYuGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "LiveAiHuYa",
+   "name": "🐯‍虎牙┃直播🐯‍",
+   "type": 3,
+   "api": "csp_LiveAiHuYaGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "吃瓜",
+   "name": "🏐吃瓜┃看球",
+   "type": 3,
+   "api": "csp_LiveGzGuard",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "style": {
+    "type": "list"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_09.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "粤迷",
+   "name": "🦊粤迷┃港剧",
+   "type": 3,
+   "api": "csp_MaiDuiDuiGuard",
+   "timeout": 10,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "jar": "http://www.sinsintv.com/CN/fty_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "ManJuAiHeMa",
+   "name": "🍉漫短┃小马🍉",
+   "type": 3,
+   "类型": "短剧",
+   "api": "csp_ManJuAiHeMaGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "ManJuAiHongGuo",
+   "name": "🍉漫短┃小红🍉",
+   "type": 3,
+   "类型": "短剧",
+   "api": "csp_ManJuAiHongGuoGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "ManJuAiQiMao",
+   "name": "🍉漫剧┃小猫🍉",
+   "type": 3,
+   "类型": "短剧",
+   "api": "csp_ManJuAiQiMaoGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "MusicAiIKtv",
+   "name": "🎼KTV┃音乐🎼",
+   "type": 3,
+   "api": "csp_MusicAiIKtvGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "MusicAiLiYuan",
+   "name": "🎎戏曲┃秒播🎎",
+   "type": 3,
+   "api": "csp_MusicAiLiYuanGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 2
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "MusicAiLunHui",
+   "name": "🎼轮回┃舞曲🎼",
+   "type": 3,
+   "api": "csp_MusicAiLunHuiGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "MusicAiQingTing",
+   "name": "🎼蜻蜓┃电台🎼",
+   "type": 3,
+   "api": "csp_MusicAiQingTingGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "MusicAiTangDou",
+   "name": "💃跳舞┃教学💃",
+   "type": 3,
+   "api": "csp_MusicAiTangDouGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 2
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "MDrive",
+   "name": "🗂我的云盘┃配置",
+   "type": 3,
+   "api": "csp_MyDriveGuard",
+   "changeable": 0,
+   "indexs": 0,
+   "searchable": 1,
+   "style": {
+    "type": "oval"
+   },
+   "ext": {
+    "Cloud-drive": "tvfan/Cloud-drive.txt"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_09.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "MyPan",
+   "name": "🐮我的┃网盘🐮",
+   "type": 3,
+   "api": "csp_MyPanGuard",
+   "searchable": 0,
+   "changeable": 0,
+   "indexs": 0,
+   "style": {
+    "type": "list"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "Douban",
+   "name": "🐮【免费分享】🐮",
+   "type": 3,
+   "api": "csp_NewDouBanGuard",
+   "indexs": 1,
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://cdn.waimaimingtang.com/file/images/bwc/20260414181247-ae51abfbfe.txt",
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "Wexconfig",
+   "name": "🐮配置┃中心🐮",
+   "type": 3,
+   "api": "csp_PanConfigGuard",
+   "searchable": 0,
+   "changeable": 0,
+   "indexs": 0,
+   "style": {
+    "type": "list"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "皮蛋",
+   "name": "🏝皮蛋┃多线",
+   "type": 3,
+   "api": "csp_PianDiGuard",
+   "timeout": 10,
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "jar": "http://www.sinsintv.com/CN/fty_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "push_agent_2",
+   "name": "🛴手机┃推送",
+   "type": 3,
+   "api": "csp_PushGuard",
+   "searchable": 0,
+   "quickSearch": 0,
+   "ext": {
+    "Cloud-drive": "tvfan/Cloud-drive.txt"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "ZPan",
+   "name": "🎈盘搜┃四盘",
+   "type": 3,
+   "api": "csp_S_zpsGuard",
+   "searchable": 1,
+   "quickSearch": 0,
+   "changeable": 0,
+   "ext": {
+    "siteUrl": "http://107.173.211.148/"
+   },
+   "indexs": 0,
+   "style": {
+    "type": "list"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_09.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "seed",
+   "name": "💡聚剧┃四盘",
+   "type": 3,
+   "api": "csp_SeedhubGuard",
+   "ext": "5++kwLhNYm9UrO9wh7Dl7eKamTee4s/5",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "indexs": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_09.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "SoAiAiPanSo",
+   "name": "🎠爱盘┃综合🎠",
+   "type": 3,
+   "api": "csp_SoAiAiPanSoGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "SoAiHaiYin",
+   "name": "🎠盘搜┃综合🎠",
+   "type": 3,
+   "api": "csp_SoAiHaiYinGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "SoAiPanSoo",
+   "name": "🎠九七┃综合🎠",
+   "type": 3,
+   "api": "csp_SoAiPanSooGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "SoAiQuanPanGuard",
+   "name": "🎠全盘┃综合🎠",
+   "type": 3,
+   "api": "csp_SoAiQuanPanGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/kstore_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "SoKaKa",
+   "name": "🎠卡卡┃综合🎠",
+   "type": 3,
+   "api": "csp_SoKaKaGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "SportAiFeiQiu",
+   "name": "🌐飞球┃体育🌐",
+   "type": 3,
+   "api": "csp_SportAiFeiQiuGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "style": {
+    "type": "list"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "SportAiGuaZi",
+   "name": "🌐瓜子┃体育🌐",
+   "type": 3,
+   "api": "csp_SportAiGuaZiGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "style": {
+    "type": "list"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "SportAiKaFei",
+   "name": "🌐咖啡┃体育🌐",
+   "type": 3,
+   "api": "csp_SportAiKaFeiGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "style": {
+    "type": "list"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "SportAiKanQiuTong",
+   "name": "🌐球通┃体育🌐",
+   "type": 3,
+   "api": "csp_SportAiKanQiuTongGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "style": {
+    "type": "list"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "SportAiKanqiu",
+   "name": "🌐八八┃体育🌐",
+   "type": 3,
+   "api": "csp_SportAiKanqiuGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "SportAiWwe",
+   "name": "🌐WWE┃体育🌐",
+   "type": 3,
+   "api": "csp_SportAiWweGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "style": {
+    "type": "list"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "爱刷",
+   "name": "♻️爱刷┃短视",
+   "type": 3,
+   "api": "csp_SsspGuard",
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "ext": {},
+   "jar": "http://www.sinsintv.com/CN/fty_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "UC",
+   "name": "🌈优汐┃搜搜",
+   "type": 3,
+   "api": "csp_UuSsGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": {
+    "Cloud-drive": "tvfan/Cloud-drive.txt"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_09.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "webdav",
+   "name": "👁️WebDav┃DIY👁️",
+   "type": 3,
+   "api": "csp_WebDAVGuard",
+   "searchable": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "WexAiGuLu",
+   "name": "💥咕噜┃秒播💥",
+   "type": 3,
+   "api": "csp_WexAiGuLuGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/kstore_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "WexHanXiaoQuan",
+   "name": "💥韩剧┃秒播💥",
+   "type": 3,
+   "api": "csp_WexAiHanXiaoQuanGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "下饭",
+   "name": "💥下饭┃秒播💥",
+   "type": 3,
+   "api": "csp_WexAiJuXiaFanGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/kstore_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "WexAiJuZhi",
+   "name": "💥橘汁┃秒播💥",
+   "type": 3,
+   "api": "csp_WexAiJuZhiGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/kstore_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "WexAiPingGuo",
+   "name": "💥苹果┃秒播💥",
+   "type": 3,
+   "api": "csp_WexAiPingGuoGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/kstore_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "WexFengYe4K",
+   "name": "💥小枫┃秒播💥",
+   "type": 3,
+   "api": "csp_WexFengYe4KGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/s15_01.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "YpanSo",
+   "name": "🐌盘她┃夸父",
+   "type": 3,
+   "api": "csp_YpanSoGuard",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "ext": {
+    "Cloud-drive": "tvfan/Cloud-drive.txt"
+   },
+   "jar": "http://www.sinsintv.com/CN/s15_09.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "有声小说",
+   "name": "🎧有声┃小说",
+   "type": 3,
+   "api": "csp_YueTingGuard",
+   "style": {
+    "type": "rect",
+    "ratio": 1
+   },
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "jar": "http://www.sinsintv.com/CN/fty_guard.jar",
+   "_src": "dcjk-guard-20261219"
+  },
+  {
+   "key": "虎牙js",
+   "name": "🐯虎牙┃直播",
+   "type": 3,
+   "api": "http://www.sinsintv.com/CN/drpy2.min.js",
+   "ext": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/虎牙.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.755
+   },
+   "timeout": 10,
+   "playerType": "2",
+   "searchable": 1,
+   "quickSearch": 0,
+   "changeable": 0,
+   "_src": "dcjk-drpy-20261219"
+  },
+  {
+   "key": "斗鱼js",
+   "name": "🐟斗鱼┃直播",
+   "type": 3,
+   "api": "http://www.sinsintv.com/CN/drpy2.min.js",
+   "ext": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/斗鱼直播.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.755
+   },
+   "timeout": 10,
+   "playerType": "2",
+   "searchable": 1,
+   "quickSearch": 0,
+   "changeable": 0,
+   "_src": "dcjk-drpy-20261219"
+  },
+  {
+   "key": "dr_兔小贝",
+   "name": "📚儿童┃启蒙",
+   "type": 3,
+   "api": "http://www.sinsintv.com/CN/drpy2.min.js",
+   "ext": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/%E5%85%94%E5%B0%8F%E8%B4%9D.js",
+   "style": {
+    "type": "rect",
+    "ratio": 1.597
+   },
+   "searchable": 0,
+   "quickSearch": 0,
+   "changeable": 0,
+   "_src": "dcjk-drpy-20261219"
   }
  ],
  "lives": [
